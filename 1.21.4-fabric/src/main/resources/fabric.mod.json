@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "chathider",
+  "version": "1.0.0",
+  "name": "Chat Hider",
+  "description": "Clean chat HUD toggle. Fully visible when typing. Press J to toggle.",
+  "icon": "chathider.png",
+  "authors": [
+    "Zimberkik"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.chathider.ChatHiderMod"
+    ]
+  },
+  "mixins": [
+    "chathider.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "chathider",
+  "version": "1.0.0",
+  "name": "Chat Hider",
+  "description": "Hides the chat HUD. Press J to toggle. Chat is visible when typing.",
+  "icon": "hide.png",
+  "authors": [
+    "Zimberkik"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.chathider.ChatHiderMod"
+    ]
+  },
+  "mixins": [
+    "chathider.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
